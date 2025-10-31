@@ -1,0 +1,107 @@
+.top-bar {
+    background: #7aaec4;
+    height: 2.5rem;
+    padding: .5rem 0;
+}
+
+.top-bar a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.navbar-brand img {
+    height: 3rem;
+}
+
+.navbar {
+    font-size: 1.5em;
+    font-weight: 600px;
+    letter-spacing: .1rem;
+}
+
+.container {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.nav_bar {
+    margin-left: auto;
+}
+
+.nav_bar li a {
+    color: black !important
+}
+
+.caurosel {
+    box-shadow: 0 0 1rem rgb(0, 0, 1);
+}
+
+.carousel-item .carousel-caption {
+    color: black;
+    align-items: center;
+    position: absolute;
+    top: 51%;
+    background: rgba(255, 255, 255, 0.5);
+    height: 200px;
+    width: 50%;
+    left: 33%;
+}
+
+.carousel-item img {
+    object-fit: contain;
+    position: relative;
+}
+
+.button_caurosol {
+    position: absolute;
+    top: 80%;
+    right: 40%;
+}
+
+.card {
+    box-shadow: 1rem;
+
+    border-radius: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+.fixed {
+    background-image: url(./assets/matrix.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    position: absolute;
+    width: 100%;
+    height: 500px;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.fix-background {
+    padding: 10rem 0;
+    position: relative
+}
+
+.row_last {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+    height: 80px;
+    width: 100%;
+    font-weight: 600;
+}
+
+.footer_svg {
+    display: flex;
+    justify-content: center;
+    color: rgb(55, 55, 209);
+}
